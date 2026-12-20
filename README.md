@@ -152,8 +152,10 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 ### Data & Analysis
 
+- [Aturio Legal Readers](https://github.com/Aturio/aturio-readers) - 15 legal research skills and official remote MCP plugins covering Singapore (`laws.sg`), Malaysia (`mylaw.my`), Brunei (`bruneilaws.com`), and Sri Lanka (`srilaws.com`) legislation and court decisions with source-linked citations. *By [@Aturio](https://github.com/Aturio)*
 - [CSV Data Summarizer](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By [@coffeefuelbump](https://github.com/coffeefuelbump)*
 - [deep-research](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) - Execute autonomous multi-step research using Gemini Deep Research Agent for market analysis, competitive landscaping, and literature reviews. *By [@sanjay3290](https://github.com/sanjay3290)*
+- [Pasal.id](https://github.com/Aturio/pasal-id-mcp) - Four Indonesian legal research skills paired with the official Pasal.id MCP server for searching national legislation (UU, PP, Perpres, Permen, Perda), checking legal-force status and amendments, verifying article citations, and finding Constitutional Court (MK) decisions. *By [@Aturio](https://github.com/Aturio)*
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [recursive-research](https://github.com/Anjos2/recursive-research) - Recursive research up to PhD level across any domain (science, tech, business, arts, humanities) with source tiering, WDM + Munger inversion for autonomous decisions, and disk checkpointing to survive context compaction. *By [@Anjos2](https://github.com/Anjos2)*
 - [root-cause-tracing](https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing) - Use when errors occur deep in execution and you need to trace back to find the original trigger.
